@@ -1,0 +1,5 @@
+,Mean F1,Std F1,Min,Max
+Naive Bayes,0.9583,0.001,0.9571,0.9595
+Logistic Regression,0.9848,0.0015,0.9828,0.9866
+Linear SVM,0.9913,0.0006,0.9905,0.9922
+Random Forest,0.9785,0.002,0.9753,0.9809
