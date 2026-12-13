@@ -1,6 +1,5 @@
 # SIFT: Fake News Classifier (ISOT dataset)
 BTCS 510-18 Programming in Python | PCTE Institute of Engineering & Technology
-Students: Rashmi (2445869), Bavneet (2445837) | Submitted to: Ms. Ishatpreet Kaur
 
 ## What it does
 Classifies news text as *likely real* or *likely fake* with a probability, using TF-IDF (1-2 word n-grams) and four
@@ -34,7 +33,3 @@ model = joblib.load("outputs/sift_logreg_pipeline.joblib")
 # use predict_news() from the notebook (cleans text, then model.predict_proba)
 ```
 
-## Individual contribution (edit before submission)
-- Rashmi (2445869): _e.g., data loading, cleaning, leakage control, EDA_
-- Bavneet (2445837): _e.g., model training, evaluation, cross-validation, prediction function, report_
-Both members understand and can explain the whole project.
